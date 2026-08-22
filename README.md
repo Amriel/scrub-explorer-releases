@@ -1,28 +1,29 @@
-# Scrub Explorer — роздача
+# Scrub Explorer — downloads
 
-Тут лежать **лише інсталятори**. Код живе в окремому приватному репозиторії.
+This repository holds **installers only**. The code lives in a separate
+private repository.
 
-## Завантажити
+## Download
 
-Свіжий інсталятор — на сторінці [Releases](../../releases/latest).
+The current installer is on the [Releases](../../releases/latest) page.
 
-Поруч із кожним інсталятором лежить файл `.sha256` з контрольною сумою.
-Перевірити завантажене можна так (PowerShell):
+A `.sha256` file sits next to each installer. To check what you
+downloaded (PowerShell):
 
 ```powershell
 Get-FileHash ScrubExplorer-2.9.1-setup.exe -Algorithm SHA256
 ```
 
-Отримане число має збігтися з тим, що у файлі `.sha256`.
+The number it prints must match the one in the `.sha256` file.
 
-## Оновлення всередині застосунку
+## Updating from inside the app
 
-Scrub Explorer уміє перевіряти оновлення сам. У налаштуваннях, у полі
-**«Адреса оновлень»**, треба вписати:
+Scrub Explorer can check for updates by itself. In Settings, in the
+**Update address** field, enter:
 
 ```
 github:Amriel/scrub-explorer-releases
 ```
 
-Поле «Ключ доступу (GitHub)» лишається порожнім — репозиторій публічний,
-ключ йому не потрібен.
+Leave "Access token (GitHub)" empty — this repository is public and
+needs no token.
