@@ -12,8 +12,8 @@ private repository; nothing here needs an account or a token.
 **[⬇ Download for Windows](../../releases/latest)** — take the
 `ScrubExplorer-<version>-setup.exe` file.
 
-**[⬇ Download for Mac (Apple Silicon)](../../releases/tag/v2.9.73)** — take
-the `ScrubExplorer-2.9.73-mac-arm64.dmg` file. How to open it the first time
+**[⬇ Download for Mac (Apple Silicon)](../../releases/tag/v2.9.74)** — take
+the `ScrubExplorer-2.9.74-mac-arm64.dmg` file. How to open it the first time
 is described on that page.
 
 ---
