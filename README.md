@@ -9,8 +9,12 @@ single file.
 This repository holds the **installers**. The code lives in a separate
 private repository; nothing here needs an account or a token.
 
-**[⬇ Download the latest version](../../releases/latest)** — take the
+**[⬇ Download for Windows](../../releases/latest)** — take the
 `ScrubExplorer-<version>-setup.exe` file.
+
+**[⬇ Download for Mac (Apple Silicon)](../../releases/tag/v2.9.73)** — take
+the `ScrubExplorer-2.9.73-mac-arm64.dmg` file. How to open it the first time
+is described on that page.
 
 ---
 
